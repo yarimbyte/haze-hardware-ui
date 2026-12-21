@@ -19,6 +19,10 @@ React gauges and charts for temperature, load, fan and disk speed.
 <Gauge label="CPU" value={62} unit="°C" max={100} />
 ```
 
+This is the hardware page of our own assistant today. The components will come from this page.
+
+![A hardware page in Turkish: a list of parts with small gauges, fan speeds, and temperature charts of five minutes](docs/images/hardware-page.png)
+
 ## How it will behave
 
 - Takes numbers from any source and makes no network requests of its own.

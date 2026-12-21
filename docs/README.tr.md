@@ -19,6 +19,10 @@ Sıcaklık, yük, fan ve disk hızı için React göstergeleri ve grafikleri.
 <Gauge label="CPU" value={62} unit="°C" max={100} />
 ```
 
+Bugün kendi asistanımızın donanım sayfası böyle. Bileşenler bu sayfadan çıkacak.
+
+![Donanım sayfası: küçük göstergeli parça listesi, fan hızları ve beş dakikalık sıcaklık grafikleri](images/hardware-page.png)
+
 ## Nasıl davranacak
 
 - Sayıları her kaynaktan alır, kendisi ağ isteği yapmaz.
