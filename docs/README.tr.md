@@ -4,8 +4,8 @@
 
 Sıcaklık, yük, fan ve disk hızı için React göstergeleri ve grafikleri.
 
-> 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
-> dönüştürüyorum.
+> 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi sistemimizde çalışıyor, sizin de kurabileceğiniz bir
+> araca dönüştürüyoruz.
 
 ## Kimin işine yarar?
 

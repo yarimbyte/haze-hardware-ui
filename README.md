@@ -4,8 +4,8 @@
 
 React gauges and charts for temperature, load, fan and disk speed.
 
-> 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
-> can install.
+> 🚧 **In progress: there is no code here yet.** A first version already runs in our own setup; we are turning it into
+> something you can install.
 
 ## Is it for you?
 
