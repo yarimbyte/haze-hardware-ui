@@ -2,8 +2,6 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-**Ready-made gauges and charts for temperature, load, fan and disk speed in React.**
-
 You have the numbers, now they have to look good. Drop in a gauge or a chart, give it your values, done.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you

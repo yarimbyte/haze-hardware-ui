@@ -2,8 +2,6 @@
 
 [🇬🇧 English](../README.md)
 
-**Sıcaklık, yük, fan ve disk hızı için React'te hazır göstergeler ve grafikler.**
-
 Sayılar elinizde, sıra güzel görünmesinde. Bir gösterge ya da grafik ekleyin, değerinizi verin, bu kadar.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
