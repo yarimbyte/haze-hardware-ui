@@ -2,18 +2,34 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-Gauges and charts for hardware values.
+**Ready-made gauges and charts for temperature, load, fan and disk speed in React.**
 
-🚧 **In progress: there is no code here yet.** It already works inside Haze, my personal AI at home, and is being
-taken out so that it runs on its own.
+You have the numbers, now they have to look good. Drop in a gauge or a chart, give it your values, done.
 
-## What it will do
+> 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
+> can install.
 
-- Shows temperature, percentage, fan and disk speed. You supply the numbers, from any source.
-- Handles missing values and gaps in a series.
-- Works in light and dark themes and on narrow screens, and makes no network requests.
+## Is it for you?
+
+- You are building a dashboard for a PC, a server or a home lab
+- You show sensor values from an ESP32 or a Raspberry Pi
+- You want a hardware page without drawing charts from scratch
+
+## What it will look like
+
+```text
+<Gauge label="CPU" value={62} unit="°C" max={100} />
+```
+
+## How it will behave
+
+- Takes numbers from any source and makes no network requests of its own.
+- Shows missing values and gaps honestly.
+- Works in light and dark themes and on a phone.
 
 Built with: React
 
-The code, its license and an installation guide will arrive together. The other projects are on the
-[yarimbyte page](https://github.com/yarimbyte).
+The code, its license and an installation guide will arrive together. Have a case it should cover? Open an issue, in
+English or Turkish.
+
+More projects and videos: [yarimbyte](https://github.com/yarimbyte) · [YouTube](https://www.youtube.com/@yarimbyte) · [Instagram](https://www.instagram.com/yarimbyte)
