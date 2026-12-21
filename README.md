@@ -2,7 +2,7 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-You have the numbers, now they have to look good. Drop in a gauge or a chart, give it your values, done.
+React gauges and charts for temperature, load, fan and disk speed.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
 > can install.
